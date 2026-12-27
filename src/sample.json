@@ -1,0 +1,73 @@
+{
+  "id": "sample-perceptron",
+  "kind": "academic",
+  "title": "What a perceptron actually does",
+  "theme": "blueprint",
+  "fps": 30,
+  "durationInFrames": 720,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "A perceptron is the smallest piece of a neural network, and it only does three things.",
+      "from": 0,
+      "durationInFrames": 85,
+      "scene": { "type": "title", "kicker": "Neural networks", "headline": ["What a perceptron", "actually does"] }
+    },
+    {
+      "id": "l2",
+      "text": "It takes some numbers in, and multiplies each one by a weight.",
+      "from": 90,
+      "durationInFrames": 85,
+      "scene": { "type": "network", "layers": [3, 1], "inputLabels": ["x1", "x2", "x3"], "outputLabel": "y", "caption": "Each line is one weight" }
+    },
+    {
+      "id": "l3",
+      "text": "It adds those up, plus one extra number called the bias.",
+      "from": 180,
+      "durationInFrames": 85,
+      "scene": {
+        "type": "equation",
+        "latex": "z = w_1x_1 + w_2x_2 + w_3x_3 + b",
+        "terms": [
+          { "latex": "w_i", "meaning": "weight: how much an input matters" },
+          { "latex": "b", "meaning": "bias: shifts the result up or down" }
+        ]
+      }
+    },
+    {
+      "id": "l4",
+      "text": "Then it squashes the total, so the answer lands between zero and one.",
+      "from": 270,
+      "durationInFrames": 85,
+      "scene": { "type": "plot", "fn": "sigmoid", "xLabel": "z", "yLabel": "output", "caption": "Sigmoid: big totals go to 1, small ones to 0" }
+    },
+    {
+      "id": "l5",
+      "text": "In code, that is two lines.",
+      "from": 360,
+      "durationInFrames": 85,
+      "scene": { "type": "code", "code": "import numpy as np\n\ndef perceptron(x, w, b):\n    z = np.dot(w, x) + b\n    return 1 / (1 + np.exp(-z))", "highlight": [4, 5], "caption": "Weighted sum, then squash" }
+    },
+    {
+      "id": "l6",
+      "text": "Attention gives each word a weight in the same way.",
+      "from": 450,
+      "durationInFrames": 85,
+      "scene": { "type": "tokens", "tokens": ["the", "cat", "sat", "on", "the", "mat"], "weights": [0.05, 0.42, 0.3, 0.03, 0.05, 0.15], "focus": 2, "caption": "Weights add up to 1" }
+    },
+    {
+      "id": "l7",
+      "text": "A confusion matrix shows where a classifier is right and wrong.",
+      "from": 540,
+      "durationInFrames": 85,
+      "scene": { "type": "matrix", "rows": [[50, 5], [10, 35]], "rowLabels": ["actual yes", "actual no"], "colLabels": ["pred yes", "pred no"], "highlight": [[0, 0], [1, 1]], "caption": "Diagonal = correct" }
+    },
+    {
+      "id": "cta",
+      "text": "Follow to learn more about data science and A I.",
+      "from": 630,
+      "durationInFrames": 80,
+      "scene": { "type": "cta", "lines": ["Follow to learn more about", "data science and AI"] }
+    }
+  ]
+}

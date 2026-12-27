@@ -1,0 +1,52 @@
+{
+  "voice_python": "C:\\path\\to\\voice-venv\\Scripts\\python.exe",
+  "hf_home": "C:\\path\\to\\models\\hf",
+  "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "claude": "claude",
+  "theme": "blueprint",
+  "post_times": [
+    "10:00",
+    "13:00",
+    "16:00",
+    "19:00"
+  ],
+  "slot_order": [
+    "tool",
+    "academic",
+    "tool",
+    "academic"
+  ],
+  "review_port": 8788,
+  "words_min": 75,
+  "words_max": 240,
+  "opening_hold_seconds": 0.5,
+  "loudness_lufs": -14,
+  "cta_spoken": "Follow to learn more about data science and A I.",
+  "cta_screen": [
+    "Follow to learn more about",
+    "data science and AI"
+  ],
+  "hashtags": "#datascience #machinelearning #ai #shorts",
+  "hashtags_business": "#smallbusiness #miami #aiautomation #ai #shorts",
+  "ig_trial_slots": [],
+  "ig_trial_graduation": "SS_PERFORMANCE",
+  "voice_engine": "elevenlabs",
+  "elevenlabs": {
+    "stability": 0.35,
+    "style": 0.25,
+    "_note": "2026-12-22 owner chose sample C after a viewer comment said the voice is monotone: stability 0.35, style 0.25, and each sentence is voiced with the sentences around it (context). Before: 0.465 / 0.07 (2026-12-18), no context.",
+    "context": true
+  },
+  "agent_model": "claude-opus-5-5",
+  "music": {
+    "enabled": true,
+    "style": "auto",
+    "speech_volume": 0.18,
+    "gap_volume": 0.3,
+    "_note": "2026-12-19 owner: a quiet sound bed on every short, deep tropical house first, other house or techno when it fits; free (made in code by scripts/soundbed.py). style: auto|tropical|deephouse|dubtechno; a short's own music_style overrides it (none = no music)."
+  },
+  "script_writer": "gemini",
+  "gemini_plain_first_dates": ["2026-12-27"],
+  "gemini_model": "gemini-4-neon-high",
+  "_length_note": "2026-12-25 owner: cap of 84 seconds from the next batch (the 12-24 shorts ran 98 to 121 s: extremely long). words_max 240 is that cap in words (words/2.95 + 1 s, with a little room). Before: 2026-12-23 owner removed the 45 s limit; approve no longer checks length. words_max 500 (about 170 s) only keeps a short under YouTube's 3-minute cap for Shorts; it is not a target. Built shorts run about words/2.95 + 1 s."
+}
