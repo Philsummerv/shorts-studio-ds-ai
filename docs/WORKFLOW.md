@@ -46,6 +46,9 @@ Every approved, built short waits in one queue that carries over from day to day
 - Signed in to the personal channel once: `python tools\youtube.py auth` (check with `python tools\youtube.py whoami`).
 - Instagram: `.secrets\ig_token.txt` holds a token for @psummerv.ds.ai from the Meta app "reel-stats" (check with `python tools\instagram.py whoami`). Without it only YouTube posts.
 - The voice step can run. It uses the sibling project's voice environment and model (paths in `config.json`).
+- The Claude Code CLI (`claude`) is installed and signed in: the research, fact-check, transcript-review and reel agents run through it.
+- The Antigravity CLI (`agy`, at `%LOCALAPPDATA%\agy\bin\agy.exe`) is installed and signed in to the owner's Google AI Ultra account: Gemini writes the concept scripts through it (`tools\gemini.py`; `"script_writer": "gemini"` and `"gemini_model"` in `config.json`). If it is missing or fails, the research draft is kept and the log says so.
+- ffmpeg, Chrome and `cloudflared` are installed (loudness and audio, rendering and page screenshots, the Instagram tunnel).
 
 ## Where things are
 
